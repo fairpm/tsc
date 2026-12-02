@@ -26,3 +26,5 @@ In addition to the co-chairs, the following Organizers are members of the TSC:
 | Kevin Cristiano | [@kcristiano](https://github.com/kcristiano) | Self | 2025-03-31 - present |
 | Namith Jawahar | [@namithj](https://github.com/namithj) | Self | 2025-08-07 - present |
 | Se Reed | [@sereedmedia](https://github.com/sereedmedia) | Self | 2025-03-31 - present |
+| Milana Cap | [@zzap](https://github.com/zzap) | Self | 2026-11-26 - present |
+| Benni Mack | [@bmack](https://github.com/bmack) | Self | 2026-11-26 - present |
